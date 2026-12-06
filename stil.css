@@ -23,6 +23,10 @@ nav a:hover,nav a.aktiv{opacity:.75}
 .mobil-meny a:last-child{border-bottom:none}
 .mobil-meny.åpen{display:flex}
 
+/* ---------- Sist oppdatert (nederst i hovedteksten) ---------- */
+.sist-oppdatert{font-style:italic;font-size:.85rem;color:#555;margin:48px 0 0}
+.sist-oppdatert:empty{display:none}
+
 /* ---------- Bunn ---------- */
 footer{background:#007998;color:#fff;text-align:center;padding:40px 24px;font-size:.85rem}
 footer a{color:#fff;text-decoration:none;margin:0 8px}
