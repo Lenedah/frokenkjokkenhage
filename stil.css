@@ -6,8 +6,12 @@
 header{background:#007998;position:sticky;top:0;z-index:100}
 .nav-inner{max-width:900px;margin:0 auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between}
 
-/* Logo: endre bredden her for å gjøre den større eller mindre */
-.logo img{height:auto;width:220px;display:block}
+/* Logo: endre bredden her for å gjøre den større eller mindre.
+   Bildefilen har mye tom plass over og under logoen. Den klippes bort her
+   (.logo-høyden og negativ margin-top) så toppen blir lavere. Hvis du endrer
+   bredden, må disse to tallene endres i samme forhold. */
+.logo{display:block;height:58px;overflow:hidden}
+.logo img{height:auto;width:220px;display:block;margin-top:-40px}
 
 /* ---------- Meny ---------- */
 nav a{font-family:"Lato",sans-serif;font-weight:400;font-size:.8rem;color:#fff;text-decoration:none;margin-left:32px;letter-spacing:.06em;text-transform:uppercase}
