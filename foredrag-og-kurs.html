@@ -71,7 +71,13 @@
     .kontakt-info h3{font-family:"Lato",sans-serif;font-weight:700;font-size:.85rem;color:#111;text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px}
     #kontakt{scroll-margin-top:110px}
     .gruppe{font-size:1.3rem;margin-top:32px;margin-bottom:16px}
-    .referanser,.pris{max-width:680px}
+    .topp-rad{display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap;margin-bottom:8px}
+    .topp-tekst{flex:1 1 320px}
+    .referanser{max-width:680px}
+    .foredrag-foto{flex:0 1 300px;margin:0}
+    .foredrag-foto img{display:block;width:100%;height:auto}
+    .foredrag-foto figcaption{font-size:.9rem;font-style:italic;color:#555;margin-top:8px;line-height:1.5}
+    .pris{max-width:680px}
     @media(max-width:640px){h1{font-size:1.9rem}h2{font-size:1.4rem}}
   </style>
 </head>
@@ -99,7 +105,15 @@
 <main>
   <h1>Foredrag og kontakt</h1>
 
-  <p>Jeg tar oppdrag på bestilling, for eksempel foredrag om dyrking eller kurs i dyrking i kjøkkenhagen. Jeg har flere mulige foredrag, og alle kan tilpasses målgruppen og tiden dere har. Temaer kan også kombineres.</p>
+  <div class="topp-rad">
+    <div class="topp-tekst">
+      <p>Jeg tar oppdrag på bestilling, for eksempel foredrag om dyrking eller kurs i dyrking i kjøkkenhagen. Jeg har flere mulige foredrag, og alle kan tilpasses målgruppen og tiden dere har. Temaer kan også kombineres.</p>
+    </div>
+    <figure class="foredrag-foto">
+      <img src="foredrag-om-jord.jpg" alt="Foredragsholder med fjernkontroll i hånden snakker foran et lysbilde om jord" />
+      <figcaption>En engasjert foredragsholder snakker om jord.</figcaption>
+    </figure>
+  </div>
 
   <details class="gruppe-boks">
     <summary><h2 class="gruppe">Forslag til lengre foredrag</h2></summary>
@@ -147,7 +161,6 @@
 
   <section class="referanser">
   <h2>Referanser</h2>
-
   <p class="sitat">Kurs 12. mai 2026:<br>«Vi opplevde kurset til Lene som svært engasjerende og inspirerende. Hun har bred kunnskap og formidler på en måte som gir deltakerne en god og praktisk basiskunnskap, uten at det blir for smalt eller ensidig. Gjengen som deltok, var klar for å gå hjem for å dyrke etter kurset. Det var også en ekstra hyggelig overraskelse å få med en tomatplante hjem som en fin avslutning på kurset.»</p>
 
   <p class="sitat-kilde">Rikke Stensen, Finansforbundet Rogaland</p>
