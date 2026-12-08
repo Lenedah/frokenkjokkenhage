@@ -25,6 +25,11 @@
     .reel-lenke::after{content:"▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;line-height:64px;text-align:center;font-size:1.6rem;color:#fff;background:rgba(0,121,152,.85);border-radius:50%;padding-left:4px}
     .reel-lenke:hover::after{background:#007998}
     @media(max-width:640px){h1{font-size:1.9rem}h2{font-size:1.4rem}}
+    .to-kol{display:flex;gap:48px;align-items:flex-start}
+    .to-kol .tekst{flex:1 1 auto;min-width:0}
+    .knapp-kolonne{flex:0 0 240px;display:flex;flex-direction:column;gap:12px;margin-top:8px}
+    .knapp-kolonne .knapp{margin-top:0;text-align:center}
+    @media(max-width:760px){.to-kol{flex-direction:column;gap:0}.knapp-kolonne{order:-1;flex:none;width:100%;margin:0 0 24px}}
   </style>
 </head>
 <body>
@@ -51,9 +56,11 @@
 <main>
   <h1>Status i hvitløkshagen</h1>
 
+  <div class="to-kol">
+  <div class="tekst">
+
   <p>Her samler jeg de viktigste hendelsene i hvitløkshagen etter hvert som sesongen går. Fortløpende oppdateringer finner du på <a href="https://www.instagram.com/frokenkjokkenhage/" target="_blank" rel="noopener">Instagram</a> og <a href="https://www.facebook.com/p/Fr%C3%B8ken-Kj%C3%B8kkenhage-61556268093773/" target="_blank" rel="noopener">Facebook</a>.</p>
 
-  <p><a href="hvitlokshagen-2027.html">← Tilbake til Hvitløkshagen 2027</a></p>
 
   <!-- Nye innlegg legges øverst, over dette, med dato, tittel og tekst. -->
 
@@ -66,6 +73,12 @@
   </div>
 
 <p class="sist-oppdatert" data-fil="status-hvitlokshagen.html"></p>
+  </div>
+
+  <div class="knapp-kolonne">
+    <a class="knapp" href="hvitlokshagen-2027.html">← Tilbake til Hvitløkshagen 2027</a>
+  </div>
+  </div>
 </main>
 
 <footer>
