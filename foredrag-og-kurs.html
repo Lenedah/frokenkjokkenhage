@@ -54,7 +54,16 @@
     .foredrag-kort .tittel{font-family:"Playfair Display",serif;font-size:1.2rem;color:#007998;line-height:1.3}
     .foredrag-kort .varighet{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:#555;margin-top:2px}
     .foredrag-kort p{font-size:1rem;margin:0;padding:0 20px 16px}
-    @media(prefers-reduced-motion:reduce){.foredrag-kort summary::after{transition:none}}
+    .gruppe-boks{margin:0 0 20px}
+    .gruppe-boks>summary{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;padding:10px 4px;border-bottom:1px solid #cfe3e9}
+    .gruppe-boks>summary::-webkit-details-marker{display:none}
+    .gruppe-boks>summary::after{content:"";flex:0 0 auto;width:9px;height:9px;border-right:2px solid #007998;border-bottom:2px solid #007998;transform:rotate(45deg);margin-top:-4px;transition:transform .2s}
+    .gruppe-boks[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+    .gruppe-boks>summary:hover{background:#f3f9fb}
+    .gruppe-boks>summary:focus-visible{outline:2px solid #007998;outline-offset:2px}
+    .gruppe-boks .gruppe{margin:0}
+    .gruppe-boks .foredrag-grid{margin-top:16px}
+    @media(prefers-reduced-motion:reduce){.foredrag-kort summary::after,.gruppe-boks>summary::after{transition:none}}
     .kontakt-info{margin:40px 0;display:grid;gap:32px;max-width:480px}
     .sosiale-lenker{display:flex;gap:16px;margin-top:8px;flex-wrap:wrap}
     .sosial-knapp{display:inline-block;border:2px solid #007998;color:#007998!important;text-decoration:none;padding:10px 20px;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase}
@@ -92,7 +101,8 @@
 
   <p>Jeg tar oppdrag på bestilling, for eksempel foredrag om dyrking eller kurs i dyrking i kjøkkenhagen. Jeg har flere mulige foredrag, og alle kan tilpasses målgruppen og tiden dere har. Temaer kan også kombineres.</p>
 
-  <h2 class="gruppe">Forslag til lengre foredrag</h2>
+  <details class="gruppe-boks">
+    <summary><h2 class="gruppe">Forslag til lengre foredrag</h2></summary>
   <div class="foredrag-grid">
       <details class="foredrag-kort">
         <summary><span class="tekst"><span class="tittel">Å dyrke i egen kjøkkenhage</span><span class="varighet">Ca. 60 minutter</span></span></summary>
@@ -103,8 +113,10 @@
         <p>For barnehager og andre som vil inspirere barn til å dyrke. Hvordan komme i gang med det man har, og grønnsaker som passer godt å dyrke sammen med barn.</p>
       </details>
   </div>
+  </details>
 
-  <h2 class="gruppe">Forslag til kortere foredrag</h2>
+  <details class="gruppe-boks">
+    <summary><h2 class="gruppe">Forslag til kortere foredrag</h2></summary>
   <div class="foredrag-grid">
       <details class="foredrag-kort">
         <summary><span class="tekst"><span class="tittel">Hvitløk: enklere enn du tror</span><span class="varighet">Ca. 30 minutter</span></span></summary>
@@ -131,6 +143,7 @@
         <p>Det korte grunnlaget for nybegynnere: jord, næring, vann, lys. Passer fint når man skal i gang med dyrking i mars–april.</p>
       </details>
   </div>
+  </details>
 
   <section class="referanser">
   <h2>Referanser</h2>
