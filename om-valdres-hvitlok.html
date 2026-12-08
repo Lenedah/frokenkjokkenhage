@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Om Valdres-hvitløk | Frøken Kjøkkenhage</title>
+  <meta name="description" content="Om hvitløken «Valdres», som dyrkes i hvitløkshagen til Frøken Kjøkkenhage." />
+  <link rel="stylesheet" href="stil.css" />
+<script src="oppdatert.js" defer></script>
+<style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:"Lato",sans-serif;background:#fff;color:#111;font-weight:300;line-height:1.7}
+    main{max-width:900px;margin:0 auto;padding:56px 24px 80px}
+    h1{font-family:"Playfair Display",serif;font-size:2.6rem;font-weight:400;color:#007998;line-height:1.2;margin-bottom:16px}
+    h2{font-family:"Playfair Display",serif;font-size:1.7rem;font-weight:400;color:#007998;margin-top:56px;margin-bottom:16px}
+    h3{font-family:"Playfair Display",serif;font-size:1.3rem;font-weight:400;color:#007998;margin-bottom:12px}
+    p{margin-bottom:16px;font-size:1.05rem}
+    a{color:#007998}
+    .knapp{display:inline-block;border:2px solid #007998;color:#007998!important;text-decoration:none;padding:10px 20px;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;margin-top:8px}
+    .knapp:hover{background:#007998;color:#fff!important}
+    @media(max-width:640px){h1{font-size:1.9rem}h2{font-size:1.4rem}}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a class="logo" href="index.html"><img src="logo.png" alt="Frøken Kjøkkenhage logo" /></a>
+    <nav>
+      <a href="om-meg.html">Om meg</a>
+      <a href="hvitlokshagen-2027.html" class="aktiv">Hvitløkshagen 2027</a>
+      <a href="arrangementer.html">Arrangementer</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <button class="hamburger" onclick="toggleMeny()" aria-label="Meny"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobil-meny" id="mobilMeny">
+    <a href="om-meg.html">Om meg</a>
+    <a href="hvitlokshagen-2027.html">Hvitløkshagen 2027</a>
+    <a href="arrangementer.html">Arrangementer</a>
+    <a href="kontakt.html">Kontakt</a>
+  </div>
+</header>
+
+<main>
+  <h1>Om Valdres-hvitløk</h1>
+
+  <p>Her skriver jeg litt om hvitløken «Valdres», som jeg dyrker i hvitløkshagen.</p>
+
+  <p><a href="hvitlokshagen-2027.html">← Tilbake til Hvitløkshagen 2027</a></p>
+
+<p class="sist-oppdatert" data-fil="om-valdres-hvitlok.html"></p>
+</main>
+
+<footer>
+  <div class="footer-nav">
+    <a href="index.html">Forside</a>
+    <a href="om-meg.html">Om meg</a>
+    <a href="hvitlokshagen-2027.html">Hvitløkshagen 2027</a>
+    <a href="arrangementer.html">Arrangementer</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="personvern.html">Personvern</a>
+  </div>
+  <p>© 2026 – Frøken Kjøkkenhage</p>
+</footer>
+
+<script>function toggleMeny(){document.getElementById("mobilMeny").classList.toggle("åpen")}</script>
+</body>
+</html>
