@@ -64,11 +64,6 @@
     .gruppe-boks .gruppe{margin:0}
     .gruppe-boks .foredrag-grid{margin-top:16px}
     @media(prefers-reduced-motion:reduce){.foredrag-kort summary::after,.gruppe-boks>summary::after{transition:none}}
-    .kontakt-info{margin:40px 0;display:grid;gap:32px;max-width:480px}
-    .sosiale-lenker{display:flex;gap:16px;margin-top:8px;flex-wrap:wrap}
-    .sosial-knapp{display:inline-block;border:2px solid #007998;color:#007998!important;text-decoration:none;padding:10px 20px;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase}
-    .sosial-knapp:hover{background:#007998;color:#fff!important}
-    .kontakt-info h3{font-family:"Lato",sans-serif;font-weight:700;font-size:.85rem;color:#111;text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px}
     #kontakt{scroll-margin-top:110px}
     .gruppe{font-size:1.3rem;margin-top:32px;margin-bottom:16px}
     .topp-rad{display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap;margin-bottom:8px}
@@ -78,6 +73,12 @@
     .foredrag-foto img{display:block;width:100%;height:auto}
     .foredrag-foto figcaption{font-size:.9rem;font-style:italic;color:#555;margin-top:8px;line-height:1.5}
     .pris{max-width:680px}
+    .kontakt-boks{background:#f3f9fb;border-left:3px solid #007998;padding:24px 28px;margin:56px 0 48px}
+    .kontakt-boks h2{margin-top:0}
+    .kontakt-liste{display:grid;gap:12px;margin-top:20px}
+    .kontakt-liste>div{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:baseline}
+    .kontakt-liste dt{font-family:"Lato",sans-serif;font-weight:700;font-size:.85rem;color:#111;text-transform:uppercase;letter-spacing:.08em}
+    .kontakt-liste dd{margin:0;font-size:1.05rem}
     @media(max-width:640px){h1{font-size:1.9rem}h2{font-size:1.4rem}}
   </style>
 </head>
@@ -173,22 +174,15 @@
   Jeg er ikke momsregistrert, så det kommer ingen mva på prisene.</p>
   </section>
 
-  <h2 id="kontakt">Ta kontakt</h2>
-  <p>Har du spørsmål, ønsker foredrag eller kurs, eller vil du samarbeide? Ta gjerne kontakt!</p>
-
-  <div class="kontakt-info">
-    <div>
-      <h3>E-post</h3>
-      <a href="mailto:frokenkjokkenhage@outlook.com" style="font-size:1.05rem">frokenkjokkenhage@outlook.com</a>
-    </div>
-    <div>
-      <h3>Sosiale medier</h3>
-      <div class="sosiale-lenker">
-        <a class="sosial-knapp" href="https://www.instagram.com/frokenkjokkenhage/" target="_blank" rel="noopener">Instagram</a>
-        <a class="sosial-knapp" href="https://www.facebook.com/p/Fr%C3%B8ken-Kj%C3%B8kkenhage-61556268093773/" target="_blank" rel="noopener">Facebook</a>
-      </div>
-    </div>
-  </div>
+  <section class="kontakt-boks">
+    <h2 id="kontakt">Ta kontakt</h2>
+    <p>Har du spørsmål, ønsker foredrag eller kurs, eller vil du samarbeide? Ta gjerne kontakt!</p>
+    <dl class="kontakt-liste">
+      <div><dt>E-post</dt><dd><a href="mailto:frokenkjokkenhage@outlook.com">frokenkjokkenhage@outlook.com</a></dd></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/frokenkjokkenhage/" target="_blank" rel="noopener">@frokenkjokkenhage</a></dd></div>
+      <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/p/Fr%C3%B8ken-Kj%C3%B8kkenhage-61556268093773/" target="_blank" rel="noopener">Frøken Kjøkkenhage</a></dd></div>
+    </dl>
+  </section>
 
 <section class="del-side" data-tekst="Se hvilke foredrag og kurs om dyrking Frøken Kjøkkenhage tilbyr. Kanskje noe for deg eller foreningen din?">
   <h2>Del siden</h2>
