@@ -40,9 +40,11 @@ a{color:#007998}
 .filosofi-kort{border-left:3px solid #007998;padding-left:16px}
 .bilde-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-top:32px}
 .bilde-grid img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
-.hero-topp{display:grid;grid-template-columns:1fr 280px;gap:32px;align-items:start}
-.hero-bilde{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
-@media(max-width:640px){h1{font-size:1.9rem}h2{font-size:1.4rem}.bilde-grid{grid-template-columns:repeat(2,1fr)}.hero-topp{grid-template-columns:1fr}.hero-bilde{max-width:280px;margin:0 auto}}
+.hero-topp{display:grid;grid-template-columns:1fr 280px;column-gap:32px;align-items:start}
+.hero-hode{grid-column:1;grid-row:1}
+.hero-tekst{grid-column:1;grid-row:2}
+.hero-bilde{grid-column:2;grid-row:2;width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+@media(max-width:640px){h1{font-size:1.9rem}h2{font-size:1.4rem}.bilde-grid{grid-template-columns:repeat(2,1fr)}.hero-topp{grid-template-columns:1fr}.hero-hode,.hero-tekst,.hero-bilde{grid-column:1;grid-row:auto}.hero-bilde{max-width:280px;margin:0 auto}}
 </style>
 </head>
 <body>
@@ -66,9 +68,11 @@ a{color:#007998}
 </header>
 <main>
 <div class="hero-topp">
-<div>
+<div class="hero-hode">
 <h1>Velkommen til<br>Frøken Kjøkkenhage</h1>
 <p style="color:#555;font-style:italic;font-family:'Playfair Display',serif;font-size:1.15rem;margin-bottom:32px">Dyrking på egne premisser</p>
+</div>
+<div class="hero-tekst">
 <p>Midt i et boligfelt i Haugesund har jeg laget en kjøkkenhage der jeg viser at det er fullt mulig å dyrke hvitløk, urter og grønnsaker – selv med begrenset plass og en travel hverdag.</p>
 <p>Jeg deler dyrkeglede gjennom:</p>
 <ul>
