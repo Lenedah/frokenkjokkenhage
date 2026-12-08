@@ -1,6 +1,11 @@
 /* Felles stil for alle sider: topp (logo og meny) og bunn.
    Endringer her gjelder automatisk for hele nettsiden. */
-@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap");
+/* Skrifttyper ligger på egen side (mappen fonter/), så besøkende slipper å hente dem fra Google. */
+@font-face{font-family:"Playfair Display";font-style:normal;font-weight:400;font-display:swap;src:url("fonter/playfair-display-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Playfair Display";font-style:italic;font-weight:400;font-display:swap;src:url("fonter/playfair-display-latin-400-italic.woff2") format("woff2")}
+@font-face{font-family:"Lato";font-style:normal;font-weight:300;font-display:swap;src:url("fonter/lato-latin-300-normal.woff2") format("woff2")}
+@font-face{font-family:"Lato";font-style:normal;font-weight:400;font-display:swap;src:url("fonter/lato-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Lato";font-style:normal;font-weight:700;font-display:swap;src:url("fonter/lato-latin-700-normal.woff2") format("woff2")}
 
 /* ---------- Topp ---------- */
 header{background:#007998;position:sticky;top:0;z-index:100}
