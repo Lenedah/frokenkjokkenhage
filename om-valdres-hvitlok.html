@@ -19,6 +19,11 @@
     .knapp{display:inline-block;border:2px solid #007998;color:#007998!important;text-decoration:none;padding:10px 20px;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;margin-top:8px}
     .knapp:hover{background:#007998;color:#fff!important}
     @media(max-width:640px){h1{font-size:1.9rem}h2{font-size:1.4rem}}
+    .to-kol{display:flex;gap:48px;align-items:flex-start}
+    .to-kol .tekst{flex:1 1 auto;min-width:0}
+    .knapp-kolonne{flex:0 0 240px;display:flex;flex-direction:column;gap:12px;margin-top:8px}
+    .knapp-kolonne .knapp{margin-top:0;text-align:center}
+    @media(max-width:760px){.to-kol{flex-direction:column;gap:0}.knapp-kolonne{order:-1;flex:none;width:100%;margin:0 0 24px}}
   </style>
 </head>
 <body>
@@ -45,11 +50,19 @@
 <main>
   <h1>Om Valdres-hvitløk</h1>
 
+  <div class="to-kol">
+  <div class="tekst">
+
   <p>Her skriver jeg litt om hvitløken «Valdres», som jeg dyrker i hvitløkshagen.</p>
 
-  <p><a href="hvitlokshagen-2027.html">← Tilbake til Hvitløkshagen 2027</a></p>
 
 <p class="sist-oppdatert" data-fil="om-valdres-hvitlok.html"></p>
+  </div>
+
+  <div class="knapp-kolonne">
+    <a class="knapp" href="hvitlokshagen-2027.html">← Tilbake til Hvitløkshagen 2027</a>
+  </div>
+  </div>
 </main>
 
 <footer>
