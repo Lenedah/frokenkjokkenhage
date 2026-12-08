@@ -35,9 +35,10 @@ nav a:hover,nav a.aktiv{opacity:.75}
 /* ---------- Del siden ---------- */
 .del-side{margin-top:48px}
 .del-side h2{font-family:"Playfair Display",serif;font-size:1.4rem;font-weight:400;color:#007998;margin:0 0 12px}
-.del-knapper{display:flex;flex-wrap:wrap;gap:12px}
-.del-knapp{display:inline-block;background:none;border:2px solid #007998;color:#007998;font-family:"Lato",sans-serif;font-weight:400;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;padding:8px 18px;cursor:pointer;line-height:1.5}
+.del-knapper{display:flex;flex-wrap:wrap;gap:16px 20px}
+.del-knapp{display:inline-flex;align-items:center;gap:10px;background:none;border:2px solid #007998;color:#007998;font-family:"Lato",sans-serif;font-weight:400;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;padding:10px 20px;cursor:pointer;line-height:1.5}
 .del-knapp:hover,.del-knapp:focus-visible{background:#007998;color:#fff}
+.del-knapp .ikon{flex:none;display:block}
 .del-knapp[hidden]{display:none}
 .del-melding{margin:8px 0 0;font-size:.9rem;color:#555;min-height:1.5em}
 
