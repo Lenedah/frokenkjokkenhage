@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Foredrag og kurs om dyrking i kjøkkenhage | Frøken Kjøkkenhage</title>
-  <meta name="description" content="Foredrag og kurs om dyrking i kjøkkenhage med Frøken Kjøkkenhage. Se forslag til foredrag på 30 og 60 minutter, eller bestill et oppdrag." />
+  <meta name="description" content="Foredrag og kurs om dyrking i kjøkkenhage med Frøken Kjøkkenhage. Se forslag til foredrag på 30 og 60 minutter, og ta kontakt for å bestille." />
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -13,13 +13,13 @@
   <meta property="og:site_name" content="Frøken Kjøkkenhage" />
   <meta property="og:locale" content="nb_NO" />
   <meta property="og:title" content="Foredrag og kurs om dyrking i kjøkkenhage | Frøken Kjøkkenhage" />
-  <meta property="og:description" content="Foredrag og kurs om dyrking i kjøkkenhage med Frøken Kjøkkenhage. Se forslag til foredrag på 30 og 60 minutter, eller bestill et oppdrag." />
+  <meta property="og:description" content="Foredrag og kurs om dyrking i kjøkkenhage med Frøken Kjøkkenhage. Se forslag til foredrag på 30 og 60 minutter, og ta kontakt for å bestille." />
   <meta property="og:url" content="https://frokenkjokkenhage.no/foredrag-og-kurs.html" />
   <meta property="og:image" content="https://frokenkjokkenhage.no/delebilde.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="stil.css?v=7" />
+  <link rel="stylesheet" href="stil.css?v=8" />
 <style>
     *{margin:0;padding:0;box-sizing:border-box}
     body{font-family:"Lato",sans-serif;background:#fff;color:#111;font-weight:300;line-height:1.7}
@@ -55,6 +55,12 @@
     .foredrag-kort .varighet{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:#555;margin-top:2px}
     .foredrag-kort p{font-size:1rem;margin:0;padding:0 20px 16px}
     @media(prefers-reduced-motion:reduce){.foredrag-kort summary::after{transition:none}}
+    .kontakt-info{margin:40px 0;display:grid;gap:32px;max-width:480px}
+    .sosiale-lenker{display:flex;gap:16px;margin-top:8px;flex-wrap:wrap}
+    .sosial-knapp{display:inline-block;border:2px solid #007998;color:#007998!important;text-decoration:none;padding:10px 20px;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase}
+    .sosial-knapp:hover{background:#007998;color:#fff!important}
+    .kontakt-info h3{font-family:"Lato",sans-serif;font-weight:700;font-size:.85rem;color:#111;text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px}
+    #kontakt{scroll-margin-top:110px}
     @media(max-width:640px){h1{font-size:1.9rem}h2{font-size:1.4rem}}
   </style>
 </head>
@@ -66,23 +72,21 @@
     <nav>
       <a href="om-meg.html">Om meg</a>
       <a href="hvitlokshagen.html">Hvitløkshagen</a>
-      <a href="foredrag-og-kurs.html" class="aktiv">Foredrag og kurs</a>
+      <a href="foredrag-og-kurs.html" class="aktiv">Foredrag og kontakt</a>
       <a href="arrangementer.html">Arrangementer</a>
-      <a href="kontakt.html">Kontakt</a>
     </nav>
     <button class="hamburger" onclick="toggleMeny()" aria-label="Meny" aria-expanded="false" aria-controls="mobilMeny"><span></span><span></span><span></span></button>
   </div>
   <div class="mobil-meny" id="mobilMeny">
     <a href="om-meg.html">Om meg</a>
     <a href="hvitlokshagen.html">Hvitløkshagen</a>
-    <a href="foredrag-og-kurs.html">Foredrag og kurs</a>
+    <a href="foredrag-og-kurs.html">Foredrag og kontakt</a>
     <a href="arrangementer.html">Arrangementer</a>
-    <a href="kontakt.html">Kontakt</a>
   </div>
 </header>
 
 <main>
-  <h1>Foredrag og kurs</h1>
+  <h1>Foredrag og kontakt</h1>
 
   <h2>Foredrag jeg kan holde</h2>
   <p>Jeg har flere ferdige foredrag om dyrking. Alle kan tilpasses målgruppen og tiden dere har, og temaer kan kombineres.</p>
@@ -139,7 +143,7 @@
 
       <p>Innhold og varighet tilpasses etter ønske.</p>
 
-      <a class="knapp" href="kontakt.html">Ta kontakt</a>
+      <a class="knapp" href="foredrag-og-kurs.html#kontakt">Ta kontakt</a>
     </div>
 
     <div>
@@ -150,6 +154,23 @@
       <p class="sitat-kilde">Rikke Stensen, Finansforbundet Rogaland</p>
     </div>
   </div>
+  <h2 id="kontakt">Ta kontakt</h2>
+  <p>Har du spørsmål, ønsker foredrag eller kurs, eller vil du samarbeide? Ta gjerne kontakt!</p>
+
+  <div class="kontakt-info">
+    <div>
+      <h3>E-post</h3>
+      <a href="mailto:frokenkjokkenhage@outlook.com" style="font-size:1.05rem">frokenkjokkenhage@outlook.com</a>
+    </div>
+    <div>
+      <h3>Sosiale medier</h3>
+      <div class="sosiale-lenker">
+        <a class="sosial-knapp" href="https://www.instagram.com/frokenkjokkenhage/" target="_blank" rel="noopener">Instagram</a>
+        <a class="sosial-knapp" href="https://www.facebook.com/p/Fr%C3%B8ken-Kj%C3%B8kkenhage-61556268093773/" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </div>
+
 <section class="del-side" data-tekst="Se hvilke foredrag og kurs om dyrking Frøken Kjøkkenhage tilbyr. Kanskje noe for deg eller foreningen din?">
   <h2>Del siden</h2>
   <div class="del-knapper">
@@ -168,9 +189,8 @@
     <a href="index.html">Forside</a>
     <a href="om-meg.html">Om meg</a>
     <a href="hvitlokshagen.html">Hvitløkshagen</a>
-    <a href="foredrag-og-kurs.html">Foredrag og kurs</a>
+    <a href="foredrag-og-kurs.html">Foredrag og kontakt</a>
     <a href="arrangementer.html">Arrangementer</a>
-    <a href="kontakt.html">Kontakt</a>
   </div>
   <p>© 2026 – Frøken Kjøkkenhage</p>
 </footer>
