@@ -19,13 +19,13 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="stil.css?v=3" />
+  <link rel="stylesheet" href="stil.css?v=5" />
 <style>
     *{margin:0;padding:0;box-sizing:border-box}
-    body{font-family:"Lato",sans-serif;background:#fff;color:#111;font-weight:300;line-height:1.7}
+    body{font-family:"Lato",sans-serif;background:#fff;color:#111;font-weight:400;line-height:1.7}
     main{max-width:900px;margin:0 auto;padding:56px 24px 80px}
     h1{font-family:"Playfair Display",serif;font-size:2.6rem;font-weight:400;color:#007998;line-height:1.2;margin-bottom:16px}
-    h3{font-family:"Lato",sans-serif;font-weight:700;font-size:.85rem;color:#111;text-transform:uppercase;letter-spacing:.08em;margin-bottom:8px}
+    .kontakt-info h2{font-family:"Lato",sans-serif;font-weight:700;font-size:.85rem;color:#111;text-transform:uppercase;letter-spacing:.08em;margin:0 0 8px}
     p{margin-bottom:16px;font-size:1.05rem}
     a{color:#007998}
     .kontakt-info{margin:40px 0;display:grid;gap:32px;max-width:480px}
@@ -46,7 +46,7 @@
       <a href="arrangementer.html">Arrangementer</a>
       <a href="kontakt.html" class="aktiv">Kontakt</a>
     </nav>
-    <button class="hamburger" onclick="toggleMeny()" aria-label="Meny"><span></span><span></span><span></span></button>
+    <button class="hamburger" onclick="toggleMeny()" aria-label="Meny" aria-expanded="false" aria-controls="mobilMeny"><span></span><span></span><span></span></button>
   </div>
   <div class="mobil-meny" id="mobilMeny">
     <a href="om-meg.html">Om meg</a>
@@ -62,11 +62,11 @@
 
   <div class="kontakt-info">
     <div>
-      <h3>E-post</h3>
+      <h2>E-post</h2>
       <a href="mailto:frokenkjokkenhage@outlook.com" style="font-size:1.05rem">frokenkjokkenhage@outlook.com</a>
     </div>
     <div>
-      <h3>Sosiale medier</h3>
+      <h2>Sosiale medier</h2>
       <div class="sosiale-lenker">
         <a class="sosial-knapp" href="https://www.instagram.com/frokenkjokkenhage/" target="_blank" rel="noopener">Instagram</a>
         <a class="sosial-knapp" href="https://www.facebook.com/p/Fr%C3%B8ken-Kj%C3%B8kkenhage-61556268093773/" target="_blank" rel="noopener">Facebook</a>
@@ -88,7 +88,7 @@
   <p>© 2026 – Frøken Kjøkkenhage</p>
 </footer>
 
-<script>function toggleMeny(){document.getElementById("mobilMeny").classList.toggle("åpen")}</script>
+<script>function toggleMeny(){var a=document.getElementById("mobilMeny").classList.toggle("åpen");document.querySelector(".hamburger").setAttribute("aria-expanded",a)}</script>
 
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "45141b78a82849e79b0e2d3fca8fcb1f"}'></script><!-- End Cloudflare Web Analytics -->
 </body>

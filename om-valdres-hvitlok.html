@@ -19,10 +19,10 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="stil.css?v=3" />
+  <link rel="stylesheet" href="stil.css?v=5" />
 <style>
     *{margin:0;padding:0;box-sizing:border-box}
-    body{font-family:"Lato",sans-serif;background:#fff;color:#111;font-weight:300;line-height:1.7}
+    body{font-family:"Lato",sans-serif;background:#fff;color:#111;font-weight:400;line-height:1.7}
     main{max-width:900px;margin:0 auto;padding:56px 24px 80px}
     h1{font-family:"Playfair Display",serif;font-size:2.6rem;font-weight:400;color:#007998;line-height:1.2;margin-bottom:16px}
     h2{font-family:"Playfair Display",serif;font-size:1.7rem;font-weight:400;color:#007998;margin-top:56px;margin-bottom:16px}
@@ -54,7 +54,7 @@
       <a href="arrangementer.html">Arrangementer</a>
       <a href="kontakt.html">Kontakt</a>
     </nav>
-    <button class="hamburger" onclick="toggleMeny()" aria-label="Meny"><span></span><span></span><span></span></button>
+    <button class="hamburger" onclick="toggleMeny()" aria-label="Meny" aria-expanded="false" aria-controls="mobilMeny"><span></span><span></span><span></span></button>
   </div>
   <div class="mobil-meny" id="mobilMeny">
     <a href="om-meg.html">Om meg</a>
@@ -122,7 +122,7 @@
   <p>© 2026 – Frøken Kjøkkenhage</p>
 </footer>
 
-<script>function toggleMeny(){document.getElementById("mobilMeny").classList.toggle("åpen")}</script>
+<script>function toggleMeny(){var a=document.getElementById("mobilMeny").classList.toggle("åpen");document.querySelector(".hamburger").setAttribute("aria-expanded",a)}</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "45141b78a82849e79b0e2d3fca8fcb1f"}'></script><!-- End Cloudflare Web Analytics -->
 <script src="del.js" defer></script>
 </body>

@@ -3,7 +3,6 @@
 /* Skrifttyper ligger på egen side (mappen fonter/), så besøkende slipper å hente dem fra Google. */
 @font-face{font-family:"Playfair Display";font-style:normal;font-weight:400;font-display:swap;src:url("fonter/playfair-display-latin-400-normal.woff2") format("woff2")}
 @font-face{font-family:"Playfair Display";font-style:italic;font-weight:400;font-display:swap;src:url("fonter/playfair-display-latin-400-italic.woff2") format("woff2")}
-@font-face{font-family:"Lato";font-style:normal;font-weight:300;font-display:swap;src:url("fonter/lato-latin-300-normal.woff2") format("woff2")}
 @font-face{font-family:"Lato";font-style:normal;font-weight:400;font-display:swap;src:url("fonter/lato-latin-400-normal.woff2") format("woff2")}
 @font-face{font-family:"Lato";font-style:normal;font-weight:700;font-display:swap;src:url("fonter/lato-latin-700-normal.woff2") format("woff2")}
 
@@ -20,7 +19,7 @@ header{background:#007998;position:sticky;top:0;z-index:100}
 
 /* ---------- Meny ---------- */
 nav a{font-family:"Lato",sans-serif;font-weight:400;font-size:.8rem;color:#fff;text-decoration:none;margin-left:32px;letter-spacing:.06em;text-transform:uppercase}
-nav a:hover,nav a.aktiv{opacity:.75}
+nav a:hover,nav a.aktiv{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
 .hamburger{display:none;flex-direction:column;cursor:pointer;gap:5px;background:none;border:none;padding:4px}
 .hamburger span{display:block;width:24px;height:2px;background:#fff}
 .mobil-meny{display:none;flex-direction:column;background:#007998;padding:8px 24px 16px}
