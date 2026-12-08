@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Status i hvitløkshagen | Frøken Kjøkkenhage</title>
+  <meta name="description" content="De viktigste hendelsene i hvitløkshagen til Frøken Kjøkkenhage." />
+  <link rel="stylesheet" href="stil.css" />
+<script src="oppdatert.js" defer></script>
+<style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:"Lato",sans-serif;background:#fff;color:#111;font-weight:300;line-height:1.7}
+    main{max-width:900px;margin:0 auto;padding:56px 24px 80px}
+    h1{font-family:"Playfair Display",serif;font-size:2.6rem;font-weight:400;color:#007998;line-height:1.2;margin-bottom:16px}
+    h2{font-family:"Playfair Display",serif;font-size:1.7rem;font-weight:400;color:#007998;margin-top:56px;margin-bottom:16px}
+    h3{font-family:"Playfair Display",serif;font-size:1.3rem;font-weight:400;color:#007998;margin-bottom:12px}
+    p{margin-bottom:16px;font-size:1.05rem}
+    a{color:#007998}
+    .knapp{display:inline-block;border:2px solid #007998;color:#007998!important;text-decoration:none;padding:10px 20px;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase;margin-top:8px}
+    .knapp:hover{background:#007998;color:#fff!important}
+    .innlegg{margin-top:32px}
+    .innlegg-dato{font-size:.95rem;color:#555;margin-bottom:4px}
+    .reel-lenke{display:block;position:relative;max-width:320px;margin-top:12px}
+    .reel-lenke img{width:100%;height:auto;display:block}
+    .reel-lenke::after{content:"▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;line-height:64px;text-align:center;font-size:1.6rem;color:#fff;background:rgba(0,121,152,.85);border-radius:50%;padding-left:4px}
+    .reel-lenke:hover::after{background:#007998}
+    @media(max-width:640px){h1{font-size:1.9rem}h2{font-size:1.4rem}}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a class="logo" href="index.html"><img src="logo.png" alt="Frøken Kjøkkenhage logo" /></a>
+    <nav>
+      <a href="om-meg.html">Om meg</a>
+      <a href="hvitlokshagen-2027.html" class="aktiv">Hvitløkshagen 2027</a>
+      <a href="arrangementer.html">Arrangementer</a>
+      <a href="kontakt.html">Kontakt</a>
+    </nav>
+    <button class="hamburger" onclick="toggleMeny()" aria-label="Meny"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobil-meny" id="mobilMeny">
+    <a href="om-meg.html">Om meg</a>
+    <a href="hvitlokshagen-2027.html">Hvitløkshagen 2027</a>
+    <a href="arrangementer.html">Arrangementer</a>
+    <a href="kontakt.html">Kontakt</a>
+  </div>
+</header>
+
+<main>
+  <h1>Status i hvitløkshagen</h1>
+
+  <p>Her samler jeg de viktigste hendelsene i hvitløkshagen etter hvert som sesongen går. Fortløpende oppdateringer finner du på <a href="https://www.instagram.com/frokenkjokkenhage/" target="_blank" rel="noopener">Instagram</a> og <a href="https://www.facebook.com/p/Fr%C3%B8ken-Kj%C3%B8kkenhage-61556268093773/" target="_blank" rel="noopener">Facebook</a>.</p>
+
+  <p><a href="hvitlokshagen-2027.html">← Tilbake til Hvitløkshagen 2027</a></p>
+
+  <!-- Nye innlegg legges øverst, over dette, med dato, tittel og tekst. -->
+
+  <div class="innlegg">
+    <p class="innlegg-dato">05.12.2026</p>
+    <h3>520 fedd i jorden</h3>
+    <a class="reel-lenke" href="https://www.instagram.com/reel/Dgkuc3Dzrsd/" target="_blank" rel="noopener" aria-label="Se reelen «520 fedd i jorden» på Instagram">
+      <img src="hvitlok-reel-520-fedd.jpg" alt="Stillbilde fra reelen om hvitløksfedd som settes i jorden" />
+    </a>
+  </div>
+
+<p class="sist-oppdatert" data-fil="status-hvitlokshagen.html"></p>
+</main>
+
+<footer>
+  <div class="footer-nav">
+    <a href="index.html">Forside</a>
+    <a href="om-meg.html">Om meg</a>
+    <a href="hvitlokshagen-2027.html">Hvitløkshagen 2027</a>
+    <a href="arrangementer.html">Arrangementer</a>
+    <a href="kontakt.html">Kontakt</a>
+    <a href="personvern.html">Personvern</a>
+  </div>
+  <p>© 2026 – Frøken Kjøkkenhage</p>
+</footer>
+
+<script>function toggleMeny(){document.getElementById("mobilMeny").classList.toggle("åpen")}</script>
+</body>
+</html>
