@@ -19,7 +19,7 @@ header{background:#007998;position:sticky;top:0;z-index:100}
 .logo img{height:auto;width:220px;display:block;margin-top:-40px}
 
 /* ---------- Meny ---------- */
-nav a{font-family:"Lato",sans-serif;font-weight:400;font-size:.8rem;color:#fff;text-decoration:none;margin-left:32px;letter-spacing:.06em;text-transform:uppercase}
+nav a{font-family:"Lato",sans-serif;font-weight:400;font-size:.8rem;color:#fff;text-decoration:none;margin-left:32px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
 nav a:hover,nav a.aktiv{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
 .hamburger{display:none;flex-direction:column;cursor:pointer;gap:5px;background:none;border:none;padding:4px}
 .hamburger span{display:block;width:24px;height:2px;background:#fff}
@@ -49,4 +49,4 @@ footer a:hover{text-decoration:underline}
 .footer-nav{margin-bottom:12px}
 
 /* ---------- Mobil ---------- */
-@media(max-width:640px){nav{display:none}.hamburger{display:flex}}
+@media(max-width:900px){nav{display:none}.hamburger{display:flex}}
