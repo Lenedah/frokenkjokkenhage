@@ -41,7 +41,6 @@
     .bilde-kolonne img{width:100%;height:100%;object-fit:cover;display:block}
     .to-kolonner h2{margin-top:0}
     .sitat{font-style:italic;font-size:.95rem}
-    .sitat-neste{margin-top:40px}
     .sitat-kilde{font-style:normal;font-weight:400;margin-top:-8px;font-size:.95rem}
     .foredrag-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin:0 0 32px;align-items:start}
     .foredrag-kort{border:1px solid #cfe3e9;border-left:3px solid #007998}
@@ -69,7 +68,10 @@
     .gruppe{font-size:1.3rem;margin-top:32px;margin-bottom:16px}
     .topp-rad{display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap;margin-bottom:8px}
     .topp-tekst{flex:1 1 320px}
-    .referanser{max-width:680px}
+    .referanser .foredrag-grid{grid-template-columns:1fr;max-width:760px}
+    .ref-innhold{padding:0 20px 16px}
+    .ref-innhold .sitat{margin:0 0 12px}
+    .ref-innhold .sitat-kilde{margin:0}
     .foredrag-foto{flex:0 1 300px;margin:0}
     .foredrag-foto img{display:block;width:100%;height:auto}
     .foredrag-foto figcaption{font-size:.9rem;font-style:italic;color:#555;margin-top:8px;line-height:1.5}
@@ -165,19 +167,29 @@
   </div>
   </details>
 
-  <section class="referanser">
-  <h2>Referanser</h2>
-  <p class="sitat">Kurs 12. mai 2026:<br>«Vi opplevde kurset til Lene som svært engasjerende og inspirerende. Hun har bred kunnskap og formidler på en måte som gir deltakerne en god og praktisk basiskunnskap, uten at det blir for smalt eller ensidig. Gjengen som deltok, var klar for å gå hjem for å dyrke etter kurset. Det var også en ekstra hyggelig overraskelse å få med en tomatplante hjem som en fin avslutning på kurset.»</p>
-
-  <p class="sitat-kilde">Rikke Stensen, Finansforbundet Rogaland</p>
-
-  <p class="sitat sitat-neste">Kurs 5. mars 2026:<br>«Vi hadde besøk av Frøken Kjøkkenhage på et personalmøte i barnehagen. Vi ønsket å få ny inspirasjon og flere ideer til vårt prosjekt «Fra jord til bord», og kurset innfridde virkelig forventningene våre!<br><br>
-  Lene formidlet kunnskap og engasjement på en inspirerende og praktisk måte. Vi fikk mange gode tips, ideer og forslag til hvordan vi kan involvere barna i dyrking og utforsking av matens vei fra jord til bord.<br><br>
-  Det som var ekstra kjekt, var at vi fikk med oss både hvitløk og ulike typer frø som vi kunne dyrke videre sammen med barna. Hvitløken vi plantet, utviklet seg til mange store og flotte hvitløk! Dette ga oss en konkret og lærerik erfaring som vi kunne dele med barna gjennom prosjektet vårt.<br><br>
-  Kurset ga oss masse inspirasjon, ny kunnskap og lyst til å fortsette å utforske gleden ved å dyrke vår egen mat sammen med barna. Vi kan absolutt anbefale Frøken Kjøkkenhage til andre barnehager som ønsker å komme i gang med, eller videreutvikle, arbeidet med dyrking og «Fra jord til bord».»</p>
-
-  <p class="sitat-kilde">Hilde Lund-Andersen, Læringsverkstedet Ekrene Natur- og Gårdsbarnehage</p>
-  </section>
+  <details class="gruppe-boks referanser">
+    <summary><h2 class="gruppe">Referanser</h2></summary>
+    <!-- Ny referanse: kopier en hel <details class="foredrag-kort">…</details>-blokk under og bytt ut organisasjon, dato, sitat og navn. -->
+    <div class="foredrag-grid">
+      <details class="foredrag-kort">
+        <summary><span class="tekst"><span class="tittel">Finansforbundet Rogaland</span><span class="varighet">Kurs 12. mai 2026</span></span></summary>
+        <div class="ref-innhold">
+          <p class="sitat">«Vi opplevde kurset til Lene som svært engasjerende og inspirerende. Hun har bred kunnskap og formidler på en måte som gir deltakerne en god og praktisk basiskunnskap, uten at det blir for smalt eller ensidig. Gjengen som deltok, var klar for å gå hjem for å dyrke etter kurset. Det var også en ekstra hyggelig overraskelse å få med en tomatplante hjem som en fin avslutning på kurset.»</p>
+          <p class="sitat-kilde">Rikke Stensen, Finansforbundet Rogaland</p>
+        </div>
+      </details>
+      <details class="foredrag-kort">
+        <summary><span class="tekst"><span class="tittel">Ekrene Natur- og Gårdsbarnehage</span><span class="varighet">Kurs 5. mars 2026</span></span></summary>
+        <div class="ref-innhold">
+          <p class="sitat">«Vi hadde besøk av Frøken Kjøkkenhage på et personalmøte i barnehagen. Vi ønsket å få ny inspirasjon og flere ideer til vårt prosjekt «Fra jord til bord», og kurset innfridde virkelig forventningene våre!<br><br>
+          Lene formidlet kunnskap og engasjement på en inspirerende og praktisk måte. Vi fikk mange gode tips, ideer og forslag til hvordan vi kan involvere barna i dyrking og utforsking av matens vei fra jord til bord.<br><br>
+          Det som var ekstra kjekt, var at vi fikk med oss både hvitløk og ulike typer frø som vi kunne dyrke videre sammen med barna. Hvitløken vi plantet, utviklet seg til mange store og flotte hvitløk! Dette ga oss en konkret og lærerik erfaring som vi kunne dele med barna gjennom prosjektet vårt.<br><br>
+          Kurset ga oss masse inspirasjon, ny kunnskap og lyst til å fortsette å utforske gleden ved å dyrke vår egen mat sammen med barna. Vi kan absolutt anbefale Frøken Kjøkkenhage til andre barnehager som ønsker å komme i gang med, eller videreutvikle, arbeidet med dyrking og «Fra jord til bord».»</p>
+          <p class="sitat-kilde">Hilde Lund-Andersen, Læringsverkstedet Ekrene Natur- og Gårdsbarnehage</p>
+        </div>
+      </details>
+    </div>
+  </details>
 
   <div class="topp-rad pris-rad">
   <section class="pris">
