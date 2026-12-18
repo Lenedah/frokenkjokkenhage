@@ -1,6 +1,6 @@
 /* Delingsknapper. Ingen kode eller data fra andre nettsteder lastes inn.
-   Facebook og e-post er vanlige lenker i selve siden. Dette scriptet skrur bare på
-   "Del" (enhetens egen delingsmeny, der den finnes) og "Kopier lenke". */
+   Dette scriptet skrur bare på "Del" (enhetens egen delingsmeny, der den finnes,
+   f.eks. på mobil) og "Kopier lenke" (vises når "Del" ikke finnes, f.eks. på pc). */
 (function () {
   var boks = document.querySelector(".del-side");
   if (!boks) return;
@@ -17,6 +17,8 @@
   var mobil = boks.querySelector('[data-del="mobil"]');
   if (mobil && navigator.share) {
     mobil.hidden = false;
+    var kopierKnapp = boks.querySelector('[data-del="kopier"]');
+    if (kopierKnapp) kopierKnapp.remove();
     mobil.addEventListener("click", function () {
       navigator.share({ title: document.title, text: tekst, url: url }).catch(function () {});
     });
