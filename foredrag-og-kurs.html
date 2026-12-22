@@ -19,7 +19,7 @@
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="stylesheet" href="stil.css?v=9" />
+  <link rel="stylesheet" href="stil.css?v=10" />
 <style>
     *{margin:0;padding:0;box-sizing:border-box}
     body{font-family:"Lato",sans-serif;background:#fff;color:#111;font-weight:300;line-height:1.7}
@@ -86,7 +86,11 @@
     .kontakt-liste>div{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:baseline}
     .kontakt-liste dt{font-family:"Lato",sans-serif;font-weight:700;font-size:.85rem;color:#111;text-transform:uppercase;letter-spacing:.08em}
     .kontakt-liste dd{margin:0;font-size:1.05rem}
-    @media(max-width:640px){h1{font-size:1.9rem}h2{font-size:1.4rem}}
+    .kontakt-boks a,.kontakt-boks strong{overflow-wrap:anywhere}
+    .utdrag{max-width:680px;margin:40px auto 28px;text-align:center}
+    .utdrag p{font-family:"Playfair Display",serif;font-style:italic;font-size:1.05rem;color:#444;margin-bottom:4px}
+    .utdrag footer{background:none;color:#555;padding:0;font-size:.8rem}
+    @media(max-width:640px){h1{font-size:1.9rem}h2{font-size:1.4rem}.kontakt-boks{padding:24px 20px}.kontakt-liste>div{grid-template-columns:1fr;gap:0}}
   </style>
 </head>
 <body>
@@ -118,31 +122,31 @@
       <p>Jeg tar oppdrag på bestilling, for eksempel foredrag om dyrking eller kurs i dyrking i kjøkkenhagen. Jeg har flere mulige foredrag, og alle kan tilpasses målgruppen og tiden dere har. Temaer kan også kombineres.</p>
     </div>
     <figure class="foredrag-foto">
-      <img src="foredrag-om-jord.jpg" alt="Foredragsholder med fjernkontroll i hånden snakker foran et lysbilde om jord" />
+      <img src="foredrag-om-jord.jpg" width="700" height="525" alt="Foredragsholder med fjernkontroll i hånden snakker foran et lysbilde om jord" />
       <figcaption>En engasjert foredragsholder snakker om jord.</figcaption>
     </figure>
   </div>
 
-  <details class="gruppe-boks">
-    <summary><h2 class="gruppe">Forslag til lengre foredrag</h2></summary>
+  <section>
+    <h2 class="gruppe">Forslag til lengre foredrag</h2>
   <div class="foredrag-grid">
       <details class="foredrag-kort">
         <summary><span class="tekst"><span class="tittel">Dyrking på egne premisser: en kjøkkenhage som passer ditt liv</span><span class="varighet">Ca. 60 minutter</span></span></summary>
         <p>«Alt» man trenger å vite om å dyrke i kjøkkenhagen – på en enkel måte. Inkludert tips om grønnsaker man får til. <strong>Du går hjem med mot og tips til å sette i gang.</strong></p>
       </details>
       <details class="foredrag-kort">
-        <summary><span class="tekst"><span class="tittel">	Små frø, store opplevelser – dyrkeglede med barn</span><span class="varighet">Ca. 60 minutter</span></span></summary>
+        <summary><span class="tekst"><span class="tittel">Små frø, store opplevelser – dyrkeglede med barn</span><span class="varighet">Ca. 60 minutter</span></span></summary>
         <p>For barnehager og andre som vil inspirere barn til å dyrke. Hvordan komme i gang med det man har, og grønnsaker som passer godt å dyrke sammen med barn. <strong>Du får ideer til det som er enkelt og gir mestring for barna.</strong></p>
       </details>
   </div>
-  </details>
+  </section>
 
-  <details class="gruppe-boks">
-    <summary><h2 class="gruppe">Forslag til kortere foredrag</h2></summary>
+  <section>
+    <h2 class="gruppe">Forslag til kortere foredrag</h2>
   <div class="foredrag-grid">
       <details class="foredrag-kort">
         <summary><span class="tekst"><span class="tittel">Hvitløk: enklere enn du tror</span><span class="varighet">Ca. 30 minutter</span></span></summary>
-        <p>Hva er forskjellen på de ulike hvitløkene? Hvordan formerer man hvitløk? Hvordan plantes og høstes hvitløk? Hva med lagring? <strong>Her lærer man det viktiste for å kunne dyrke din egen hvitløk.</strong></p>
+        <p>Hva er forskjellen på de ulike hvitløkene? Hvordan formerer man hvitløk? Hvordan plantes og høstes hvitløk? Hva med lagring? <strong>Her lærer man det viktigste for å kunne dyrke egen hvitløk.</strong></p>
       </details>
       <details class="foredrag-kort">
         <summary><span class="tekst"><span class="tittel">Chili og paprika: fra frø til frukt</span><span class="varighet">Ca. 30 minutter</span></span></summary>
@@ -165,10 +169,15 @@
         <p>Det korte grunnlaget for nybegynnere: jord, næring, vann, lys. Passer fint når man skal i gang med dyrking i mars–april. <strong>Du får basisforståelsen for å kunne gå i gang med vellykket kjøkkenhage hjemme.</strong></p>
       </details>
   </div>
-  </details>
+  </section>
+
+  <blockquote class="utdrag">
+    <p>«Lene formidlet kunnskap og engasjement på en inspirerende og praktisk måte.»</p>
+    <footer>Hilde Lund-Andersen, Læringsverkstedet Ekrene Natur- og Gårdsbarnehage</footer>
+  </blockquote>
 
   <details class="gruppe-boks referanser">
-    <summary><h2 class="gruppe">Referanser</h2></summary>
+    <summary><h2 class="gruppe">Les hele referansene</h2></summary>
     <!-- Ny referanse: kopier en hel <details class="foredrag-kort">…</details>-blokk under og bytt ut organisasjon, dato, sitat og navn. -->
     <div class="foredrag-grid">
       <details class="foredrag-kort">
@@ -199,7 +208,7 @@
   Jeg er ikke momsregistrert, så det kommer ingen mva på prisene.</p>
   </section>
   <figure class="foredrag-foto">
-    <img src="foredrag-kalmoll.jpg" width="900" height="796" loading="lazy" alt="Foredragsholder står foran et lysbilde om kålmøll og kållarver og snakker til et publikum som sitter i sofaer og stoler" />
+    <img src="foredrag-kalmoll.jpg" width="700" height="619" loading="lazy" alt="Foredragsholder står foran et lysbilde om kålmøll og kållarver og snakker til et publikum som sitter i sofaer og stoler" />
     <figcaption>Foredrag om dyrking i egen kjøkkenhage.</figcaption>
   </figure>
   </div>
@@ -224,7 +233,7 @@
   </div>
   <p class="del-melding" role="status" aria-live="polite"></p>
 </section>
-<p class="sist-oppdatert">Siden er sist oppdatert: 11.12.2026</p>
+<p class="sist-oppdatert">Siden er sist oppdatert: 22.12.2026</p>
 </main>
 
 <footer>
@@ -234,6 +243,7 @@
     <a href="hvitlokshagen.html">Hvitløkshagen</a>
     <a href="foredrag-og-kurs.html">Foredrag og kontakt</a>
     <a href="arrangementer.html">Arrangementer</a>
+    <a href="personvern.html">Personvern</a>
   </div>
   <p>© 2026 – Frøken Kjøkkenhage · Org.nr. 934 855 884</p>
 </footer>

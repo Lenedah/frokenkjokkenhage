@@ -50,3 +50,6 @@ footer a:hover{text-decoration:underline}
 
 /* ---------- Mobil ---------- */
 @media(max-width:900px){nav{display:none}.hamburger{display:flex}}
+
+/* ---------- Bilder: riktig form selv om bredde/høyde står i koden ---------- */
+main img{height:auto}
