@@ -57,6 +57,10 @@
     .foredrag-kort .varighet{font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:#555;margin-top:2px}
     .foredrag-kort p{font-size:1rem;margin:0;padding:0 20px 16px}
     @media(prefers-reduced-motion:reduce){.foredrag-kort summary::after{transition:none}}
+    .fakta{border-left:3px solid #007998;background:#f3f9fb;padding:14px 20px;margin:0 0 20px}
+    .fakta>div{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:baseline}
+    .fakta dt{font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.08em}
+    .fakta dd{margin:0;font-size:1.05rem}
     @media(max-width:640px){h1{font-size:1.9rem}h2{font-size:1.4rem}}
   </style>
 </head>
@@ -90,7 +94,13 @@
 
       <h3>Foredrag hos Buøy og Hundvåg hagelag</h3>
 
-      <p>Klokken 19:00 den 20. april 2027 har hagelaget invitert meg til å ha foredrag om dyrking i kjøkkenhage på Hundvåg Bydelshus, Øyahuset på Hundvåg! 🥳</p>
+      <dl class="fakta">
+        <div><dt>Dato</dt><dd><time datetime="2027-04-20T19:00+02:00">Tirsdag 20. april 2027</time></dd></div>
+        <div><dt>Tid</dt><dd>Kl. 19:00</dd></div>
+        <div><dt>Sted</dt><dd>Hundvåg Bydelshus, Øyahuset på Hundvåg</dd></div>
+      </dl>
+
+      <p>Hagelaget har invitert meg til å ha foredrag om dyrking i kjøkkenhage! 🥳</p>
 
       <p><strong>Hva skal jeg snakke om?</strong></p>
       <ul>
@@ -128,7 +138,7 @@
   </div>
   <p class="del-melding" role="status" aria-live="polite"></p>
 </section>
-<p class="sist-oppdatert">Siden er sist oppdatert: 08.12.2026</p>
+<p class="sist-oppdatert">Siden er sist oppdatert: 22.12.2026</p>
 </main>
 
 <footer>
